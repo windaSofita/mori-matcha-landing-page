@@ -1,0 +1,573 @@
+/* =========================
+   1. RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f5e9;
+    color: #26351f;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   2. COLORS
+========================= */
+
+:root {
+    --dark-green: #26351f;
+    --green: #687c42;
+    --light-green: #dfe6c8;
+    --cream: #f7f5e9;
+    --white: #ffffff;
+}
+
+
+/* =========================
+   3. NAVBAR
+========================= */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 25px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    font-size: 0.9rem;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    background-color: var(--green);
+    color: white;
+
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+
+/* =========================
+   4. BUTTON
+========================= */
+
+.button {
+    display: inline-block;
+
+    background-color: var(--green);
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   5. HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    padding: 120px 7% 70px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 60px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.eyebrow {
+    color: var(--green);
+
+    font-size: 0.75rem;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(3.5rem, 6vw, 6rem);
+
+    line-height: 0.95;
+
+    letter-spacing: -3px;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 em {
+    color: var(--green);
+}
+
+.hero-text > p:not(.eyebrow) {
+    color: #686e61;
+
+    max-width: 450px;
+
+    margin-bottom: 30px;
+
+    font-size: 1.05rem;
+}
+
+
+/* =========================
+   6. HERO IMAGE
+========================= */
+
+.hero-image {
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--light-green);
+
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 85%;
+    max-width: 450px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   7. SECTION
+========================= */
+
+section:not(.hero) {
+    padding: 100px 7%;
+}
+
+.section-title {
+    text-align: center;
+
+    max-width: 650px;
+
+    margin: 0 auto 60px;
+}
+
+.section-title h2 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(2.5rem, 4vw, 4rem);
+
+    line-height: 1;
+
+    margin-bottom: 20px;
+}
+
+.section-title p:last-child {
+    color: #686e61;
+}
+
+
+/* =========================
+   8. BENEFITS
+========================= */
+
+.benefits {
+    background-color: #eeefdf;
+}
+
+.benefit-list {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.benefit-list article {
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    transition: 0.3s;
+}
+
+.benefit-list article:hover {
+    transform: translateY(-6px);
+}
+
+.benefit-list span {
+    font-size: 2rem;
+
+    display: block;
+
+    margin-bottom: 20px;
+}
+
+.benefit-list h3 {
+    margin-bottom: 10px;
+}
+
+.benefit-list p {
+    color: #686e61;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   9. PRODUCT
+========================= */
+
+.product {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+.product-image {
+    min-height: 500px;
+
+    background-color: var(--light-green);
+
+    border-radius: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image img {
+    width: 85%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+}
+
+.product-text h2 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(2.5rem, 4vw, 4rem);
+
+    line-height: 1;
+
+    margin-bottom: 25px;
+}
+
+.product-text h2 em {
+    color: var(--green);
+}
+
+.product-text > p:not(.eyebrow) {
+    color: #686e61;
+
+    margin-bottom: 25px;
+}
+
+.product-text ul {
+    list-style: none;
+
+    margin-bottom: 30px;
+}
+
+.product-text li {
+    margin-bottom: 12px;
+}
+
+.product-text li::before {
+    content: "✓";
+
+    color: var(--green);
+
+    font-weight: bold;
+
+    margin-right: 10px;
+}
+
+
+/* =========================
+   10. REVIEWS
+========================= */
+
+.review-list {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.review-list article {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    border: 1px solid #e4e4d7;
+}
+
+.stars {
+    color: #b99a3c;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+.review-list article > p:not(.stars) {
+    color: #50564c;
+
+    margin-bottom: 25px;
+}
+
+.review-list small {
+    display: block;
+
+    color: #888d80;
+
+    margin-top: 3px;
+}
+
+
+/* =========================
+   11. FINAL CTA
+========================= */
+
+.final-cta {
+    margin: 0 7% 80px;
+
+    padding: 90px 30px;
+
+    background-color: var(--dark-green);
+
+    color: white;
+
+    border-radius: 35px;
+
+    text-align: center;
+}
+
+.final-cta h2 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(2.5rem, 5vw, 5rem);
+
+    line-height: 1;
+
+    margin-bottom: 20px;
+}
+
+.final-cta h2 em {
+    color: #b7c97c;
+}
+
+.final-cta p {
+    opacity: 0.75;
+
+    margin-bottom: 30px;
+}
+
+.final-cta .button {
+    background-color: #e1e7c5;
+
+    color: var(--dark-green);
+}
+
+
+/* =========================
+   12. FOOTER
+========================= */
+
+footer {
+    padding: 30px 7%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #777c70;
+
+    font-size: 0.8rem;
+}
+
+/* =========================
+   13. MOBILE MENU BUTTON
+========================= */
+
+.menu-toggle {
+    display:none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: var(--dark-green);
+    cursor: pointer;
+}
+
+/* =========================
+   13. MOBILE
+========================= */
+
+
+
+
+@media (max-width: 800px) {
+
+    .menu-toggle {
+    display: block;
+    }
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        position: absolute;
+
+        top: 80px;
+        left: 5%;
+        right: 5%;
+
+        display: none;
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 25px;
+
+        background-color: white;
+
+        border-radius: 20px;
+
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding: 130px 5% 70px;
+    }
+
+    .hero-text {
+        margin: auto;
+    }
+
+    .hero-text > p:not(.eyebrow) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    section:not(.hero) {
+        padding: 75px 5%;
+    }
+
+    .benefit-list,
+    .product,
+    .review-list {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        gap: 50px;
+    }
+
+    .product-image {
+        min-height: 350px;
+    }
+
+    .final-cta {
+        margin: 0 5% 50px;
+
+        padding: 70px 20px;
+    }
+
+    footer {
+        padding: 25px 5%;
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+}
